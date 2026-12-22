@@ -1,13 +1,13 @@
 <a href="https://emulog.app/yeoul/en/"><img src=".github/images/yeoul.jpg" alt="An M-VAVE FM-1 and a TrimUI Brick joined by a cable, lying in shallow water over the word 여울"></a>
 
-# Yeoul 여울 <sup>beta</sup>
+# 여울(Yeoul) - FM-1+Brick groovebox <sup>beta</sup>
 
-**FM-1 for the keys. Brick for the rest.**<br>
-Yeoul turns an M-VAVE FM-1 and a TrimUI Brick, joined by one USB-C cable, into a single instrument.
+**Plug in an FM-1. Get a groovebox.**<br>
+Connect an M-VAVE FM-1 to a TrimUI Brick with a USB-C cable: 27 keys, 48 sounds, no computer needed.
 
 ### [▶ Play it in your browser](https://emulog.app/yeoul/en/) · [♡ Add a wish](https://github.com/yazzang-homelab/yeoul/issues/new?template=wishlist.yml) · [한국어](#한국어)
 
-The page is not a video. The instrument itself runs in it, so you can press every key on the FM-1 and the buttons on the face of the Brick.
+The Brick on that page is running the real Yeoul. All 27 keys work, and so do the buttons on the front of the Brick.
 
 <br>
 
@@ -17,14 +17,14 @@ The page is not a video. The instrument itself runs in it, so you can press ever
 <td width="50%"><img src=".github/images/studio.jpg" alt="Studio mode: the Brick shows a timeline of coloured parts"></td>
 </tr>
 <tr>
-<td valign="top"><b>Live.</b> Press A and play. What you played comes round again, and the next part goes on top.</td>
-<td valign="top"><b>Studio.</b> Press SELECT and your loop becomes one lane of a timeline. The music never stops.</td>
+<td valign="top"><b>Press A, play, get a loop.</b> Stack drums, bass, keys, lead and pad. B undoes a mistake.</td>
+<td valign="top"><b>SELECT opens the arranger.</b> Lay your loops out on a 128-bar timeline while playback carries on.</td>
 </tr>
 </table>
 
 <img src=".github/images/each.jpg" alt="In the dark, the FM-1's keys light up to show where the clips are on the Brick's timeline">
 
-**Each other's screen.** Play the FM-1 and the Brick shows it. Touch the Brick and the FM-1's keys light up with the clips, the playhead and the value you're changing.
+**Pick bars with the keys.** Hold L1 and the 16 white keys are bars 1 to 16. Hold X to set a clip's pitch and level. The key lights show the current value.
 
 ## Where the beta stands
 
@@ -53,16 +53,16 @@ What would make you reach for it every day?
 
 ## 한국어
 
-**건반은 FM-1. 소리와 화면은 Brick.**<br>
-여울은 USB-C 케이블 하나로 이어진 M-VAVE FM-1과 TrimUI Brick을 악기 하나로 만듭니다.
+**Brick에 FM-1을 꽂으면 그루브박스가 됩니다.**<br>
+M-VAVE FM-1과 TrimUI Brick을 USB-C 케이블로 이으면 됩니다. 건반 27개, 소리 48가지. 컴퓨터는 없어도 됩니다.
 
 ### [▶ 브라우저에서 연주하기](https://emulog.app/yeoul/) · [♡ 바라는 점 남기기](https://github.com/yazzang-homelab/yeoul/issues/new?template=wishlist.yml)
 
-소개 페이지는 영상이 아닙니다. 악기가 그 안에서 실제로 돌아가서, FM-1의 건반과 Brick 앞면의 버튼을 직접 누를 수 있습니다.
+소개 페이지의 Brick에서는 실제 여울이 실행되고 있습니다. 건반 27개와 Brick 앞면 버튼이 모두 작동합니다.
 
-- **라이브.** A를 누르고 치면 방금 친 것이 되돌아와 반복되고, 그 위로 다음 파트를 얹습니다.
-- **스튜디오.** SELECT를 누르면 맴돌던 파트가 타임라인의 한 줄이 됩니다. 음악은 멈추지 않습니다.
-- **서로의 화면.** FM-1을 치면 Brick에 보이고, Brick을 만지면 FM-1의 건반에 불이 켜집니다.
+- **A 누르고 치면 루프 하나.** 드럼, 베이스, 건반, 리드, 패드를 차례로 쌓습니다. 틀리면 B로 되돌립니다.
+- **SELECT 누르면 편곡 화면.** 만든 루프를 128마디 타임라인에 놓습니다. 재생은 계속됩니다.
+- **마디는 건반으로.** L1을 누르고 있으면 흰 건반 16개가 1마디부터 16마디까지입니다. X를 누르고 있으면 클립의 높이와 세기를 맞춥니다.
 
 ### 베타는 지금
 
