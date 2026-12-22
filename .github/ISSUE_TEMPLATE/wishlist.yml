@@ -1,0 +1,47 @@
+name: "♡ Wishlist · 위시리스트"
+description: "What do you want Yeoul to do? 여울에 바라는 점을 남겨 주세요."
+title: "♡ "
+labels: ["wishlist"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or Korean, both are fine. This page is public, so please leave out anything private.
+        한국어도 영어도 좋습니다. 누구나 보는 글이니 개인정보는 적지 마세요.
+  - type: textarea
+    id: wish
+    attributes:
+      label: "Your wish · 바라는 점"
+      placeholder: "I wish I could… / …할 수 있으면 좋겠어요"
+    validations:
+      required: true
+  - type: dropdown
+    id: about
+    attributes:
+      label: "What is it about? · 무엇에 관한 건가요?"
+      options:
+        - "Sounds · 소리"
+        - "Live looping · 라이브"
+        - "Studio and songs · 스튜디오와 곡"
+        - "The screen · 화면"
+        - "Other machines · 다른 기기"
+        - "Something else · 그 밖에"
+    validations:
+      required: true
+  - type: dropdown
+    id: have
+    attributes:
+      label: "Which do you own? · 갖고 있는 기기"
+      options:
+        - "Both · 둘 다"
+        - "TrimUI Brick"
+        - "M-VAVE FM-1"
+        - "Neither yet · 아직 없음"
+    validations:
+      required: true
+  - type: checkboxes
+    id: test
+    attributes:
+      label: "Beta"
+      options:
+        - label: "I'd like to try the beta on my own machines. · 제 기기로 베타를 시험해 보고 싶어요."
